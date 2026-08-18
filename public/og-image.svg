@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#EDF4F7"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#1A5E8C"/>
+
+  <path d="M140 440 L600 120 L1060 440 Z" fill="none" stroke="#1A5E8C" stroke-width="4"/>
+  <line x1="140" y1="440" x2="1060" y2="440" stroke="#1A5E8C" stroke-width="4"/>
+  <line x1="600" y1="120" x2="600" y2="60" stroke="#D84A2A" stroke-width="4"/>
+
+  <text x="600" y="280" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="100" font-weight="600" fill="#1A2B38">Fritid</text>
+  <text x="600" y="345" text-anchor="middle" font-family="'Courier New', monospace" font-size="20" fill="#1A5E8C" letter-spacing="8">SAILING CLUB — GOTHENBURG</text>
+
+  <text x="600" y="450" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#45606F">Learn the water, the slow way.</text>
+  <text x="600" y="495" text-anchor="middle" font-family="'Courier New', monospace" font-size="14" fill="#849AA8" letter-spacing="3">SINCE 1962 · 180 MEMBERS · 12 CLUB BOATS</text>
+</svg>
