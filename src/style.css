@@ -4,7 +4,7 @@
   --surface: #F7FAFC;
   --ink: #1A2B38;
   --ink-soft: #45606F;
-  --ink-mute: #849AA8;
+  --ink-mute: #566B79;
   --blue: #1A5E8C;
   --blue-hover: #154D74;
   --blue-deep: #103B5C;
@@ -68,14 +68,6 @@ ul { list-style: none; }
   margin: 0 auto;
   padding-left: var(--pad);
   padding-right: var(--pad);
-}
-
-.kicker {
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.22em;
-  color: var(--blue);
-  margin-bottom: 1rem;
 }
 
 .lede {
@@ -273,7 +265,6 @@ ul { list-style: none; }
   padding-bottom: clamp(3rem, 7vw, 5.5rem);
 }
 
-.hero-copy .kicker { color: #A5C8DE; }
 
 .hero-copy h1 {
   font-family: var(--display);
@@ -459,8 +450,6 @@ ul { list-style: none; }
   text-align: center;
 }
 
-.club-kicker { color: #A5C8DE; }
-
 .club-inner blockquote {
   font-family: var(--display);
   font-weight: 400;
@@ -620,7 +609,6 @@ ul { list-style: none; }
   padding-bottom: clamp(4rem, 8vw, 7rem);
 }
 
-.band-copy .kicker { color: #A5C8DE; }
 
 .band-copy h2 {
   font-family: var(--display);
@@ -646,7 +634,6 @@ ul { list-style: none; }
   text-align: center;
 }
 
-.section-blue .kicker { color: #A5C8DE; }
 
 .cta-panel h2 {
   font-family: var(--display);
